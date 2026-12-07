@@ -1,7 +1,7 @@
-# NBR 6023:2018 — Referências
+# NBR 6023:2025 — Referências
 
 > Norma da ABNT que define como formatar referências bibliográficas em trabalhos acadêmicos brasileiros.
-> Última revisão: 2018. Está em vigor.
+> Edição vigente: **3ª edição (21 maio 2025)**, mantendo a estrutura geral da edição de 2018 com ajustes pontuais (e-localização em artigos eletrônicos, local opcional em documentos online sem cidade, *ca.* em itálico, etc.).
 
 ---
 
@@ -250,4 +250,4 @@ SOBRENOME, P. **Título traduzido**: subtítulo. Tradução de Nome do Tradutor.
 
 ## Fonte oficial
 
-ASSOCIAÇÃO BRASILEIRA DE NORMAS TÉCNICAS. **NBR 6023**: informação e documentação — referências — elaboração. Rio de Janeiro: ABNT, 2018.
+ASSOCIAÇÃO BRASILEIRA DE NORMAS TÉCNICAS. **NBR 6023**: informação e documentação — referências — elaboração. Rio de Janeiro: ABNT, 2025.

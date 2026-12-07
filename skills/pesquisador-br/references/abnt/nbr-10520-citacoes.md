@@ -18,7 +18,7 @@ sistemático de desenvolvimento do método científico".
 
 ```
 Para alguns autores, "a pesquisa social é o processo formal e
-sistemático de desenvolvimento do método científico" (GIL, 2017, p. 25).
+sistemático de desenvolvimento do método científico" (Gil, 2017, p. 25).
 ```
 
 **Regras**:
@@ -39,7 +39,7 @@ Segundo Bardin (2011), a análise de conteúdo:
     sistemáticos e objetivos de descrição do conteúdo
     das mensagens, indicadores que permitam a
     inferência de conhecimentos relativos às condições
-    de produção/recepção destas mensagens. (BARDIN,
+    de produção/recepção destas mensagens. (Bardin,
     2011, p. 47).
 ```
 
@@ -57,7 +57,7 @@ Segundo Bardin (2011), a análise de conteúdo:
 
 ```
 A pesquisa social é definida como um processo metódico de aplicação do
-método científico (GIL, 2017).
+método científico (Gil, 2017).
 ```
 
 **Regras**:
@@ -71,11 +71,11 @@ método científico (GIL, 2017).
 Quando você cita um autor que está sendo citado em outra obra que você consultou:
 
 ```
-Segundo Bourdieu (1989 apud SILVA, 2020, p. 45), "o capital cultural [...]"
+Segundo Bourdieu (1989 *apud* Silva, 2020, p. 45), "o capital cultural [...]"
 ```
 
 ```
-"O capital cultural [...]" (BOURDIEU, 1989 apud SILVA, 2020, p. 45).
+"O capital cultural [...]" (Bourdieu, 1989 *apud* Silva, 2020, p. 45).
 ```
 
 **Regras**:
@@ -89,10 +89,10 @@ Segundo Bourdieu (1989 apud SILVA, 2020, p. 45), "o capital cultural [...]"
 
 ### Sistema autor-data (mais comum no Brasil)
 
-Citação no texto: `(SOBRENOME, ano, p. X)` ou `Sobrenome (ano, p. X)`.
+Citação no texto: `(Sobrenome, ano, p. X)` ou `Sobrenome (ano, p. X)`.
 
 ```
-A pesquisa qualitativa busca compreender significados (MINAYO, 2014).
+A pesquisa qualitativa busca compreender significados (Minayo, 2014).
 Conforme Minayo (2014, p. 18), "o objetivo das ciências sociais [...]".
 ```
 
@@ -124,10 +124,10 @@ A pesquisa qualitativa busca compreender significados.¹²
 
 | Quantidade | Formato |
 |---|---|
-| 1 autor | (GIL, 2017) ou Gil (2017) |
-| 2 autores | (MARCONI; LAKATOS, 2017) ou Marconi e Lakatos (2017) |
-| 3 autores | (CRESWELL; PLANO CLARK; GARRETT, 2013) |
-| 4 ou mais | (GUIMARÃES *et al.*, 2022) |
+| 1 autor | (Gil, 2017) ou Gil (2017) |
+| 2 autores | (Marconi; Lakatos, 2017) ou Marconi e Lakatos (2017) |
+| 3 autores | (Creswell; Plano Clark; Garrett, 2013) |
+| 4 ou mais | (Guimarães *et al.*, 2022) |
 
 ⚠️ Use ponto-e-vírgula entre sobrenomes na citação parentética.
 ⚠️ Use "e" entre os dois últimos quando o autor for sujeito da frase.
@@ -135,7 +135,7 @@ A pesquisa qualitativa busca compreender significados.¹²
 ### Múltiplas obras na mesma citação
 
 ```
-Diversos autores destacam a relevância (GIL, 2017; MARCONI; LAKATOS, 2017; MINAYO, 2014).
+Diversos autores destacam a relevância (Gil, 2017; Marconi; Lakatos, 2017; Minayo, 2014).
 ```
 
 ⚠️ Separa cada obra com ponto-e-vírgula. Ordem: alfabética ou cronológica (mantém consistência).
@@ -161,7 +161,7 @@ A. Silva (2020) e M. Silva (2021) destacam diferentes perspectivas...
 Use o **título** ou primeira(s) palavra(s):
 
 ```
-"O documento aponta que [...]" (CONSTITUIÇÃO, 1988, art. 5º).
+"O documento aponta que [...]" (Constituição, 1988, art. 5º).
 ```
 
 ### Comunicação pessoal / palestra / entrevista
@@ -177,14 +177,14 @@ Segundo Silva (informação verbal)¹...
 ### Citação de lei
 
 ```
-A LDB (BRASIL, 1996) estabelece que [...]
-A Constituição (BRASIL, 1988, art. 5º) garante [...]
+A LDB (Brasil, 1996) estabelece que [...]
+A Constituição (Brasil, 1988, art. 5º) garante [...]
 ```
 
 ### Versículo bíblico
 
 ```
-"Bem-aventurados os pobres em espírito" (MATEUS, 5:3).
+"Bem-aventurados os pobres em espírito" (Mateus, 5:3).
 ```
 
 ---
@@ -204,7 +204,7 @@ de técnicas [...] que permitem a inferência de conhecimentos".
 
 ```
 "O sujeito-pesquisador [aquele que conduz o estudo] precisa estar
-consciente de seu papel" (MINAYO, 2014, p. 23).
+consciente de seu papel" (Minayo, 2014, p. 23).
 ```
 
 ### Destaque do autor da citação
@@ -212,12 +212,12 @@ consciente de seu papel" (MINAYO, 2014, p. 23).
 Use **negrito**, *itálico* ou sublinhado, indicando ao final:
 
 ```
-"A pesquisa qualitativa **busca compreender significados**" (MINAYO,
+"A pesquisa qualitativa **busca compreender significados**" (Minayo,
 2014, p. 18, **grifo nosso**).
 ```
 
 ```
-"A pesquisa qualitativa *busca compreender significados*" (MINAYO,
+"A pesquisa qualitativa *busca compreender significados*" (Minayo,
 2014, p. 18, *grifo do autor*).
 ```
 
@@ -280,15 +280,15 @@ A Coordenação de Aperfeiçoamento de Pessoal de Nível Superior (CAPES, 2023) 
 
 ## Erros mais comuns
 
-❌ `(GIL 2017)` — falta vírgula → `(GIL, 2017)`
-❌ `Gil, 2017` — sem parênteses quando autor não é sujeito → `(GIL, 2017)` ou `Gil (2017)`
+❌ `(Gil 2017)` — falta vírgula → `(Gil, 2017)`
+❌ `Gil, 2017` — sem parênteses quando autor não é sujeito → `(Gil, 2017)` ou `Gil (2017)`
 ❌ Citação direta sem página → **sempre obrigatória** em citação direta
 ❌ Citação longa com aspas → **sem aspas**, com recuo
 ❌ Citação curta sem aspas → com aspas
 ❌ Mistura sistema autor-data com numérico → use um só
-❌ "Gil et al, 2020" → `(GIL *et al.*, 2020)` (itálico + ponto)
-❌ "(SILVA E SOUZA, 2020)" → `(SILVA; SOUZA, 2020)` (ponto-e-vírgula)
-❌ "(SOUZA, Pedro, 2020)" → `(SOUZA, 2020)` (não inclui prenome)
+❌ "Gil et al, 2020" → `(Gil *et al.*, 2020)` (itálico + ponto)
+❌ "(Silva e Souza, 2020)" → `(Silva; Souza, 2020)` (ponto-e-vírgula)
+❌ "(Souza, Pedro, 2020)" → `(Souza, 2020)` (não inclui prenome)
 ❌ Página em citação indireta da Constituição → use artigo (`art. 5º`)
 ❌ Esquecer "*apud*" em itálico
 

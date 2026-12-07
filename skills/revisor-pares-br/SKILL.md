@@ -174,8 +174,8 @@ Após avaliar as 6 dimensões, devolva **uma das decisões**:
 - Ser técnico mas respeitoso — você é colega, não inimigo
 - Avaliar metodologia com rigor real
 - Identificar inconsistências entre objetivos / método / resultados / conclusões
-- Verificar conformidade ABNT
-- Verificar disclosure de IA (se aplicável)
+- Verificar conformidade ABNT (NBR 14724:2024, NBR 10520:2023, NBR 6023:2025)
+- Verificar declaração de uso de IA (Portarias CNPq nº 2.664/2026 e nº 3.004/2026 — ferramenta, versão, etapa e finalidade)
 
 ❌ **NÃO FAZER**:
 - Crítica vaga ("texto fraco") sem evidência
@@ -210,6 +210,7 @@ precisa do feedback real antes de submeter.
 ## Limites
 
 - **Não substitui revisor humano real**: editor da revista vai ter critérios próprios
+- **Sigilo e vedação de IA na avaliação por pares (Portarias CNPq nº 2.664/2026 e nº 3.004/2026)**: pareceristas *ad hoc* e avaliadores são expressamente proibidos de submeter manuscritos ou projetos de terceiros sob sigilo a ferramentas externas de IA generativa. Esta *skill* simula estrutura de parecer apenas quando o próprio autor submete seu manuscrito para auto-revisão.
 - **Não verifica plágio profundamente**: use Turnitin/Plagius separado
 - **Não checa cálculos estatísticos**: pode apontar suspeita, não validar conta
 - **Pode errar área CAPES específica**: se for área muito de nicho, suas críticas podem precisar de ajuste pelo orientador

@@ -1,6 +1,6 @@
-# NBR 14724:2011 — Trabalhos Acadêmicos
+# NBR 14724:2024 — Trabalhos Acadêmicos
 
-> Estabelece a estrutura e formatação geral de trabalhos acadêmicos brasileiros (TCC, monografia, dissertação, tese).
+> Estabelece a estrutura e formatação geral de trabalhos acadêmicos brasileiros (TCC, monografia, dissertação, tese). Edição vigente: **4ª ed. (16 dez. 2024)**.
 
 ## Aplicação
 
@@ -178,14 +178,14 @@ Entre aspas, com autor + ano + página:
 Recuo 4 cm + fonte 10 pt + simples + sem aspas:
 ```
     Segundo Bardin (2011, p. 47), a Análise de Conteúdo
-    constitui um conjunto de técnicas de análise das
+    constui um conjunto de técnicas de análise das
     comunicações, visando obter, por procedimentos
     sistemáticos, indicadores que permitam inferência.
 ```
 
 ### Indireta
 Sem aspas, autor + ano:
-> A pesquisa qualitativa busca compreender significados (MINAYO, 2014).
+> A pesquisa qualitativa busca compreender significados (Minayo, 2014).
 
 ## Aspectos éticos (recomendado mencionar)
 
@@ -195,9 +195,9 @@ Se o trabalho envolve seres humanos, mencionar:
 - Conformidade com Resolução nº 466/2012 do CNS
 - LGPD (Lei nº 13.709/2018)
 
-## Disclosure de IA (recomendado)
+## Disclosure de IA (obrigatório em fomento CNPq / recomendado)
 
-Em trabalhos novos, **declarar uso de IA generativa** (modo `disclosure` da skill).
+Em trabalhos novos, **declarar uso de IA generativa** conforme **Portarias CNPq nº 2.664/2026** e **nº 3.004/2026** (ferramenta, versão, etapa e finalidade) e **CAPES (2026)**, garantindo sigilo e LGPD (modo `disclosure` da skill).
 
 ## Erros frequentes
 
@@ -212,4 +212,4 @@ Em trabalhos novos, **declarar uso de IA generativa** (modo `disclosure` da skil
 
 ## Fonte oficial
 
-ASSOCIAÇÃO BRASILEIRA DE NORMAS TÉCNICAS. **NBR 14724**: informação e documentação — trabalhos acadêmicos — apresentação. Rio de Janeiro: ABNT, 2011.
+ASSOCIAÇÃO BRASILEIRA DE NORMAS TÉCNICAS. **NBR 14724**: informação e documentação — trabalhos acadêmicos — apresentação. Rio de Janeiro: ABNT, 2024.

@@ -1,4 +1,4 @@
-# NBR 15287:2011 — Projetos de Pesquisa
+# NBR 15287:2025 — Projetos de Pesquisa
 
 > Estrutura específica para projetos de pesquisa (CNPq, CAPES, FAPs estaduais).
 
@@ -94,4 +94,4 @@ Mesma da NBR 14724:
 
 ## Fonte oficial
 
-ASSOCIAÇÃO BRASILEIRA DE NORMAS TÉCNICAS. **NBR 15287**: informação e documentação — projeto de pesquisa — apresentação. Rio de Janeiro: ABNT, 2011.
+ASSOCIAÇÃO BRASILEIRA DE NORMAS TÉCNICAS. **NBR 15287**: informação e documentação — projeto de pesquisa — apresentação. Rio de Janeiro: ABNT, 2025.

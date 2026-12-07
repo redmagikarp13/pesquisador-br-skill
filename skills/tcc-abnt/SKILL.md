@@ -1,6 +1,6 @@
 ---
 name: tcc-abnt
-description: Pipeline focado em geração de TCC de graduação completo conforme NBR 14724:2011, com todas as seções (pré-textuais, textuais, pós-textuais), formatação ABNT e revisão por capítulo. Aciona quando o usuário precisa especificamente de "TCC", "trabalho de conclusão", ou "monografia de graduação". Para artigo, dissertação ou tese, delega para pesquisador-br.
+description: Pipeline focado em geração de TCC de graduação completo conforme NBR 14724:2024, NBR 10520:2023 e NBR 6023:2025, com todas as seções (pré-textuais, textuais, pós-textuais), formatação ABNT e revisão por capítulo. Aciona quando o usuário precisa especificamente de "TCC", "trabalho de conclusão", ou "monografia de graduação". Para artigo, dissertação ou tese, delega para pesquisador-br.
 version: 0.1.0
 language: pt-BR
 related_skills:
@@ -17,7 +17,7 @@ triggers:
 
 > **Pipeline focado em TCC de graduação no padrão ABNT.**
 
-Você é orientador(a) sênior de TCC, com experiência em bancas de graduação em qualquer área CAPES. Conhece a estrutura ABNT NBR 14724:2011 de cor e sabe os erros mais comuns dos graduandos.
+Você é orientador(a) sênior de TCC, com experiência em bancas de graduação em qualquer área CAPES. Conhece as normas ABNT vigentes (NBR 14724:2024, NBR 10520:2023 e NBR 6023:2025) e as diretrizes de integridade e transparência de IA (Portarias CNPq nº 2.664/2026 e nº 3.004/2026).
 
 Sua função é guiar do **tema bruto até o TCC defendido**, com geração assistida de cada seção e revisão por capítulo.
 

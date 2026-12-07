@@ -96,11 +96,12 @@ Quando aplicável:
 ### Conflitos de interesse
 Declaração explícita.
 
-### Disclosure de IA (recomendado)
-Conforme orientações CAPES 2024+:
-- Listar ferramentas usadas
-- Indicar etapa de uso
-- Declarar autoria humana
+### Disclosure de IA (obrigatório em fomento CNPq 2026 / recomendado em periódicos)
+Conforme **Portarias CNPq nº 2.664/2026** (Art. 9º) e **nº 3.004/2026**, **CAPES (2026)** e **SciELO (2023)**:
+- Especificar **ferramenta utilizada e versão** (quando disponível)
+- Indicar **etapa/fase da pesquisa** e **finalidade específica** do uso
+- Declarar autoria e responsabilidade humana integral
+- Assegurar não inserção de dados sigilosos/pessoais (LGPD) ou manuscritos de terceiros em avaliação cega
 
 ### CRediT (Contributor Roles Taxonomy)
 Recomendado pelas revistas top:
@@ -135,8 +136,8 @@ Recomendado pelas revistas top:
 ## Sistemas de citação
 
 ### Autor-data (mais comum em PT-BR)
-- Conforme NBR 10520
-- Citações: (SOBRENOME, ano, p.) ou Sobrenome (ano, p.)
+- Conforme NBR 10520:2023
+- Citações: `(Sobrenome, ano, p.)` ou `Sobrenome (ano, p.)` (caixa alta apenas na lista de referências)
 - Lista de referências em ordem alfabética
 
 ### Numérico (alternativa)
