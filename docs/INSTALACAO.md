@@ -1,38 +1,87 @@
 # Instalação — pesquisador-br-skill
 
-Guia detalhado pra instalar a skill no Claude Code.
+Guia detalhado para instalar as skills no **Google Antigravity** (`agy`, Antigravity IDE, Antigravity 2.0) e no **Claude Code**.
 
 ---
 
 ## Pré-requisitos
 
-- **Claude Code** instalado e configurado
+- **Google Antigravity** ou **Claude Code** instalado e configurado
 - **Git** instalado
 - **Python 3.9+** (apenas se for usar os scripts utilitários)
 
 ---
 
-## Método 1: via plugin marketplace (recomendado)
+## Google Antigravity (AGY / IDE / 2.0)
 
-### Passo 1: Adicionar marketplace
+As 4 skills (`pesquisador-br`, `revisao-sistematica-br`, `revisor-pares-br` e `tcc-abnt`) seguem o formato aberto `SKILL.md` com carregamento progressivo e funcionam diretamente no Antigravity.
+
+> **Observação de compatibilidade:** o instalador `/plugin marketplace add` e os arquivos em `.claude-plugin/` são recursos específicos do Claude Code. No Antigravity, instale copiando ou criando links simbólicos das pastas de `skills/` para o diretório global ou do workspace.
+
+### Opção A: Instalação global no Antigravity
+
+Fica disponível para todos os seus projetos e workspaces na máquina:
+
+```bash
+git clone https://github.com/redmagikarp13/pesquisador-br-skill.git
+mkdir -p ~/.gemini/config/skills
+cp -r pesquisador-br-skill/skills/* ~/.gemini/config/skills/
+```
+
+### Opção B: Instalação por projeto (workspace)
+
+Ideal para versionar junto com o projeto da dissertação, artigo ou TCC:
+
+```bash
+mkdir -p .agents/skills
+cp -r /caminho/para/pesquisador-br-skill/skills/* .agents/skills/
+```
+
+### Opção C: Link simbólico no Antigravity (para desenvolvimento / atualização via `git pull`)
+
+```bash
+git clone https://github.com/redmagikarp13/pesquisador-br-skill.git
+cd pesquisador-br-skill
+mkdir -p ~/.gemini/config/skills
+ln -s "$(pwd)/skills/pesquisador-br" ~/.gemini/config/skills/pesquisador-br
+ln -s "$(pwd)/skills/revisao-sistematica-br" ~/.gemini/config/skills/revisao-sistematica-br
+ln -s "$(pwd)/skills/revisor-pares-br" ~/.gemini/config/skills/revisor-pares-br
+ln -s "$(pwd)/skills/tcc-abnt" ~/.gemini/config/skills/tcc-abnt
+```
+
+*(Se você também centraliza skills em `~/.agents/skills/`, pode manter links simbólicos apontando de `~/.gemini/config/skills/<skill>` para `~/.agents/skills/<skill>`.)*
+
+Abra uma nova conversa no Antigravity e teste com:
+
+```text
+Use a skill pesquisador-br para revisar a estrutura de um artigo científico ABNT.
+```
+
+---
+
+## Claude Code
+
+### Método 1: via plugin marketplace (exclusivo do Claude Code)
+
+#### Passo 1: Adicionar marketplace
 
 No Claude Code, execute:
 
 ```bash
-/plugin marketplace add https://github.com/DevAlissu/pesquisador-br-skill
+/plugin marketplace add https://github.com/redmagikarp13/pesquisador-br-skill
 ```
 
-### Passo 2: Instalar plugin
+#### Passo 2: Instalar plugin
 
 ```bash
 /plugin install pesquisador-br-skill
 ```
 
-### Passo 3: Reiniciar Claude Code
+#### Passo 3: Reiniciar Claude Code
 
 Saia do Claude Code e abra novamente. As skills serão detectadas automaticamente.
 
-### Passo 4: Verificar instalação
+#### Passo 4: Verificar instalação
 
 Faça uma pergunta que ative a skill:
 
@@ -44,45 +93,43 @@ Se a skill `pesquisador-br` for invocada (você verá a notificação), está fu
 
 ---
 
-## Método 2: instalação manual (avançado)
+### Método 2: instalação manual (Claude Code)
 
-### Passo 1: Clonar repositório
+#### Passo 1: Clonar repositório
 
 ```bash
-git clone https://github.com/DevAlissu/pesquisador-br-skill.git
+git clone https://github.com/redmagikarp13/pesquisador-br-skill.git
 cd pesquisador-br-skill
 ```
 
-### Passo 2: Copiar skills pra Claude Code
+#### Passo 2: Copiar skills pra Claude Code
 
-#### Linux / macOS
+##### Linux / macOS
 ```bash
 mkdir -p ~/.claude/skills
 cp -r skills/* ~/.claude/skills/
 ```
 
-#### Windows (PowerShell)
+##### Windows (PowerShell)
 ```powershell
 $claudeSkills = "$env:USERPROFILE\.claude\skills"
 New-Item -ItemType Directory -Force -Path $claudeSkills
 Copy-Item -Path .\skills\* -Destination $claudeSkills -Recurse
 ```
 
-#### Windows (Git Bash)
+##### Windows (Git Bash)
 ```bash
 mkdir -p ~/.claude/skills
 cp -r skills/* ~/.claude/skills/
 ```
 
-### Passo 3: Reiniciar Claude Code
+#### Passo 3: Reiniciar Claude Code
 
 Saia e abra novamente.
 
 ---
 
-## Método 3: link simbólico (pra desenvolvimento)
-
-Se você quer **editar a skill** e ver mudanças instantâneas (sem copiar a cada vez):
+### Método 3: link simbólico (Claude Code — desenvolvimento)
 
 ```bash
 # Linux/macOS
@@ -94,8 +141,6 @@ ln -s "$(pwd)/skills/tcc-abnt" ~/.claude/skills/tcc-abnt
 # Windows (PowerShell, requer admin)
 New-Item -ItemType SymbolicLink -Path "$env:USERPROFILE\.claude\skills\pesquisador-br" -Target "$(pwd)\skills\pesquisador-br"
 ```
-
-Agora qualquer mudança no diretório do projeto reflete na skill instalada.
 
 ---
 
@@ -113,7 +158,7 @@ A skill **não exige variáveis de ambiente** pra funcionar — todos os scripts
 
 **Sucupira (Qualis CAPES)**: não tem API pública. Consulta manual via web (o script `verifica_qualis.py` apenas guia o usuário).
 
-Se quiser usar a skill com Claude API direto (fora do Claude Code), aí sim precisa de `ANTHROPIC_API_KEY` — mas isso é uso avançado, não requisito.
+Se quiser usar a skill via API direta da Anthropic fora do Antigravity/Claude Code, é necessário `ANTHROPIC_API_KEY`.
 
 ### Scripts Python
 
@@ -150,32 +195,31 @@ Não há dependências externas — todos os scripts usam apenas `stdlib` e endp
 
 ### Skill não é detectada
 
-**Causa**: arquivo SKILL.md não está em `~/.claude/skills/<nome>/SKILL.md`.
+**Causa**: o arquivo `SKILL.md` não está no diretório esperado pelo agente.
 
-**Solução**:
+**Solução no Google Antigravity**:
+```bash
+ls ~/.gemini/config/skills/          # global
+ls .agents/skills/                   # ou por projeto
+cat ~/.gemini/config/skills/pesquisador-br/SKILL.md | head -10
+```
+
+**Solução no Claude Code**:
 ```bash
 ls ~/.claude/skills/
-# Deve mostrar: pesquisador-br/, revisao-sistematica-br/, ...
-
 cat ~/.claude/skills/pesquisador-br/SKILL.md | head -10
-# Deve mostrar o frontmatter com 'name' e 'description'
 ```
 
 ### Triggers não ativam a skill
 
-**Causa**: o usuário não usou termos do `triggers` no SKILL.md.
+**Causa**: o pedido não trouxe termos próximos à descrição no `SKILL.md`.
 
-**Solução**: tente com palavras-chave mais explícitas:
-- "Me ajude com normas ABNT"
-- "Preciso fazer um TCC"
-- "Como estruturar dissertação de mestrado?"
-
-Ou peça **explicitamente** pra invocar:
-```
+**Solução**: peça **explicitamente** para usar a skill:
+```text
 Use a skill pesquisador-br pra me ajudar com [tema]
 ```
 
-### Plugin não instala (marketplace)
+### Plugin não instala (marketplace do Claude Code)
 
 **Causa**: URL do repositório errada ou marketplace não configurado.
 
@@ -186,53 +230,51 @@ Use a skill pesquisador-br pra me ajudar com [tema]
 
 # Remover e adicionar de novo
 /plugin marketplace remove pesquisador-br-skill
-/plugin marketplace add https://github.com/DevAlissu/pesquisador-br-skill
-```
-
-### Skill carregada mas comportamento estranho
-
-**Causa**: Claude Code em cache antigo ou versão desatualizada.
-
-**Solução**:
-```bash
-# Verificar versão Claude Code
-claude --version
-
-# Limpar cache (caminho varia por SO)
-# Linux/macOS: ~/.cache/claude/
-# Windows: %LOCALAPPDATA%\claude\Cache\
-
-# Reiniciar Claude Code
+/plugin marketplace add https://github.com/redmagikarp13/pesquisador-br-skill
 ```
 
 ---
 
 ## Atualização
 
-### Atualizar via plugin
+### No Antigravity
+```bash
+cd /caminho/para/pesquisador-br-skill
+git pull origin master
+# Se instalou por cópia (sem symlink), copie novamente:
+cp -r skills/* ~/.gemini/config/skills/
+```
 
+### No Claude Code (via plugin)
 ```bash
 /plugin update pesquisador-br-skill
 ```
 
-### Atualizar via git pull
-
+### No Claude Code (manual)
 ```bash
 cd /caminho/para/pesquisador-br-skill
 git pull origin master
-cp -r skills/* ~/.claude/skills/  # Se for instalação manual
+cp -r skills/* ~/.claude/skills/
 ```
 
 ---
 
 ## Desinstalação
 
-### Via plugin
+### Antigravity
+```bash
+rm -rf ~/.gemini/config/skills/pesquisador-br
+rm -rf ~/.gemini/config/skills/revisao-sistematica-br
+rm -rf ~/.gemini/config/skills/revisor-pares-br
+rm -rf ~/.gemini/config/skills/tcc-abnt
+```
+
+### Claude Code (via plugin)
 ```bash
 /plugin uninstall pesquisador-br-skill
 ```
 
-### Manual
+### Claude Code (manual)
 ```bash
 rm -rf ~/.claude/skills/pesquisador-br
 rm -rf ~/.claude/skills/revisao-sistematica-br
@@ -249,4 +291,4 @@ rm -rf ~/.claude/skills/tcc-abnt
 3. Conheça as referências de ABNT em [`skills/pesquisador-br/references/abnt/`](../skills/pesquisador-br/references/abnt/)
 4. Experimente os scripts em [`scripts/`](../scripts/)
 
-Bem-vindo à pesquisa acadêmica brasileira no Claude Code 🇧🇷
+Bem-vindo à pesquisa acadêmica brasileira no Google Antigravity e no Claude Code 🇧🇷

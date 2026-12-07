@@ -1,9 +1,10 @@
 # 🇧🇷 pesquisador-br-skill
 
-> **A skill definitiva pra pesquisa acadêmica brasileira no Claude Code.**
-> ABNT, Qualis CAPES, Lattes, SciELO, Periódicos CAPES, BDTD — tudo nativo, em português, no padrão real das universidades brasileiras.
+> **A skill definitiva pra pesquisa acadêmica brasileira (Google Antigravity e Claude Code).**
+> ABNT, Qualis CAPES, Lattes, SciELO, Periódicos CAPES, BDTD e integridade científica (Portarias CNPq 2026) — tudo nativo, em português, no padrão real das universidades brasileiras.
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![Google Antigravity](https://img.shields.io/badge/Google%20Antigravity-SKILL.md-blue)](https://antigravity.google/docs/skills)
 [![Claude Code Plugin](https://img.shields.io/badge/Claude%20Code-Plugin-purple)](https://docs.claude.com/en/docs/claude-code/plugins)
 [![ABNT](https://img.shields.io/badge/Normas-ABNT-green)](https://www.abnt.org.br)
 [![Qualis CAPES](https://img.shields.io/badge/CAPES-Qualis-blue)](https://sucupira.capes.gov.br)
@@ -13,9 +14,10 @@
 
 ## 💡 Por que essa skill?
 
-O ecossistema Claude Code tem skills excelentes pra pesquisa acadêmica — mas **todas em inglês e padrão internacional** (APA, IMRaD, NeurIPS, Nature). Pesquisadores brasileiros precisam de:
+O ecossistema de agentes de IA tem skills excelentes pra pesquisa acadêmica — mas **todas em inglês e padrão internacional** (APA, IMRaD, NeurIPS, Nature). Pesquisadores brasileiros precisam de:
 
-- ✅ **Normas ABNT** (NBR 6023, 10520, 14724, 15287, 6028, etc) — formatação real, não aproximação
+- ✅ **Normas ABNT** (NBR 6023:2025, 10520:2023, 14724:2024, 15287:2025, 6028:2021, etc) — formatação real, não aproximação
+- ✅ **Integridade com IA (CNPq/CAPES 2026)** — regras explícitas das Portarias CNPq nº 2.664/2026 e nº 3.004/2026 (transparência, revisão cega e LGPD)
 - ✅ **Qualis CAPES** atualizado por área (49 áreas de avaliação)
 - ✅ **Plataformas brasileiras**: Lattes, SciELO, Periódicos CAPES, BDTD, Sucupira, OASISbr
 - ✅ **Português acadêmico**: impessoalidade, voz passiva, conectivos, regência culta
@@ -23,27 +25,50 @@ O ecossistema Claude Code tem skills excelentes pra pesquisa acadêmica — mas 
 - ✅ **Estruturas reais**: TCC, monografia, dissertação, tese, projeto CAPES/CNPq/FAPESP
 - ✅ **Revistas top por área**: SBC, ANPEd, ABRASCO, ANPAD, ANPOLL...
 
-Essa é a primeira skill 100% BR pro Claude Code. Construída sintetizando o melhor das skills internacionais existentes ([academic-research-skills](https://github.com/Imbad0202/academic-research-skills), [claude-scientific-writer](https://github.com/K-Dense-AI/claude-scientific-writer), [claude-scholar](https://github.com/Galaxy-Dawn/claude-scholar)) e adaptando integralmente pro contexto brasileiro.
+Baseada no projeto original de [DevAlissu](https://github.com/DevAlissu/pesquisador-br-skill), que sintetizou referências internacionais ([academic-research-skills](https://github.com/Imbad0202/academic-research-skills), [claude-scientific-writer](https://github.com/K-Dense-AI/claude-scientific-writer), [claude-scholar](https://github.com/Galaxy-Dawn/claude-scholar)) para o contexto brasileiro, e atualizada neste fork com suporte explícito ao **Google Antigravity** e às diretrizes vigentes de 2026.
 
 ---
 
 ## 🚀 Quick Start
 
-### Instalação via plugin (recomendado)
+As skills seguem o padrão aberto `SKILL.md` e funcionam nativamente no **Google Antigravity** e no **Claude Code**.
+
+### Google Antigravity (`agy`, IDE e Antigravity 2.0)
+
+**Instalação global** (todos os projetos):
 
 ```bash
-/plugin marketplace add https://github.com/DevAlissu/pesquisador-br-skill
+git clone https://github.com/redmagikarp13/pesquisador-br-skill.git
+mkdir -p ~/.gemini/config/skills
+cp -r pesquisador-br-skill/skills/* ~/.gemini/config/skills/
+```
+
+**Instalação por projeto** (dentro do workspace):
+
+```bash
+mkdir -p .agents/skills
+cp -r pesquisador-br-skill/skills/* .agents/skills/
+```
+
+*(Observação: comandos `/plugin` e o diretório `.claude-plugin/` são específicos do Claude Code; no Antigravity, o carregamento é automático a partir das pastas `~/.gemini/config/skills/` ou `.agents/skills/`.)*
+
+### Claude Code
+
+#### Instalação via plugin (exclusiva do Claude Code)
+
+```bash
+/plugin marketplace add https://github.com/redmagikarp13/pesquisador-br-skill
 /plugin install pesquisador-br-skill
 ```
 
-### Instalação manual
+#### Instalação manual
 
 ```bash
-git clone https://github.com/DevAlissu/pesquisador-br-skill.git
+git clone https://github.com/redmagikarp13/pesquisador-br-skill.git
 cp -r pesquisador-br-skill/skills/* ~/.claude/skills/
 ```
 
-Depois reinicia o Claude Code. Pronto.
+Depois reinicie o agente/sessão. Pronto.
 
 ---
 
@@ -111,15 +136,15 @@ Cada etapa tem **integrity gate**: pendências são bloqueantes.
 
 ### Normas ABNT (cobertura completa)
 - NBR 6022:2018 — Artigos em periódicos
-- NBR 6023:2018 — Referências
+- NBR 6023:2025 — Referências
 - NBR 6024:2012 — Numeração progressiva
 - NBR 6027:2012 — Sumário
 - NBR 6028:2021 — Resumo
 - NBR 6034:2004 — Índice
 - NBR 10520:2023 — Citações
 - NBR 12225:2004 — Lombada
-- NBR 14724:2011 — Trabalhos acadêmicos (estrutura, formatação)
-- NBR 15287:2011 — Projetos de pesquisa
+- NBR 14724:2024 — Trabalhos acadêmicos (estrutura, formatação)
+- NBR 15287:2025 — Projetos de pesquisa
 
 ### Qualis CAPES
 - 49 áreas de avaliação
@@ -178,7 +203,7 @@ scripts/
 
 ## 📖 Documentação
 
-- [`docs/INSTALACAO.md`](docs/INSTALACAO.md) — Guia detalhado de instalação
+- [`docs/INSTALACAO.md`](docs/INSTALACAO.md) — Guia detalhado de instalação (Antigravity e Claude Code)
 - [`docs/USO.md`](docs/USO.md) — Como usar com exemplos
 - [`docs/ARQUITETURA.md`](docs/ARQUITETURA.md) — Como a skill é estruturada
 - [`docs/CONTRIBUINDO.md`](docs/CONTRIBUINDO.md) — Como contribuir
